@@ -24,10 +24,11 @@ ThisBuild / developers := List(
   // your GitHub handle and name
   tlGitHubDev("mullerhai", "mullerhai")
 )
-ThisBuild / version := "0.1.1"
+ThisBuild / version := "0.1.2"
 
-ThisBuild / scalaVersion := "3.6.4"
-//
+ThisBuild / scalaVersion := "3.8.2"
+ThisBuild / javacOptions ++= Seq("-source", "21", "-target", "21")
+ThisBuild / scalacOptions ++= Seq("-release", "21")
 ThisBuild / tlSonatypeUseLegacyHost := false
 
 import xerial.sbt.Sonatype.sonatypeCentralHost
